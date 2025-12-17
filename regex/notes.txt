@@ -1,0 +1,9 @@
+what is lex?
+-> also known as lexical analyzer,
+tool that automatically generates c code that recognizes patterns in text.
+extension:-filename.l (with regex like rules) 
+lex filename.l generates lex.yy.c which can be compiled with a c compiler 
+
+flex is just faster version of lex
+
+

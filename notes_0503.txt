@@ -1,0 +1,12 @@
+movsb
+scasb
+
+//repeat prefix
+repeat:
+    Rep 
+    Rep 
+    Repne
+
+
+homework:
+    roll no - first name - last name - 

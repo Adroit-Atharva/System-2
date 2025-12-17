@@ -1,0 +1,44 @@
+personal notes:- 
+    the assembly code has 3 sections:
+        a. section .data
+        -contains all the initialized variables
+        b. section .bss
+        -contains all the uninitialized variables/identifiers
+        c. section .text
+        - contains most of the code i.e the main function and the header files required for the function
+
+The data types used for declaration in data section are :-
+    a. dd(1):-data double
+    b. db(4):- data byte ; anything declared using this would be converted into ascii characters
+    c. dw(2):- data word
+    d. dq(8):- quad
+    e. dt(10):- ten
+
+The data types used for declaration in bss section are :-
+    a. resb(1):-reserve byte
+    b. resw(2):- reserve word
+    c. resd(4):- reserve double
+    d. resq(8):- reserve quad
+    e. rest(10):- reserve ten
+
+section .rodata 
+    ; read only data
+
+section .bss
+    idk resb count; idk get count * db/dd/.. space
+ex. a3 resb 10 ; a3 would get 10 bytes of space
+    a1 resw 10 ; a1 would get 20 bytes of space
+    ...
+
+section .text   
+    global main ; entry point of the code
+    extern printf, puts ; extern key word used to access external library functions
+
+eflags :- contains flag resgiters
+
+cs, ss, ds,... :- segment registers
+
+st0, st1,... :- floating point registers
+
+fctrl, fstat,... :- control registers for floating points
+

@@ -1,0 +1,3 @@
+tar -cvzf pgm.tar.gz * .asm
+
+tar -t -f pgm.tar.gz

@@ -1,0 +1,18 @@
+
+
+nasm -f elf32 sec.asm -g -Fdwarf
+gcc -m32 sec.o -g -Fdwarf
+./a.out
+gdb ./a.out
+l
+b main
+r 
+disp/c $[register_name]
+disp $eflgas
+
+x/d $[register name]
+x/c $[register name]
+x/s $[register name] - 5
+sudo -s 
+cd etc/gdb 
+ls
